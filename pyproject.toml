@@ -16,5 +16,18 @@ dependencies = [
 [project.scripts]
 toil-tracker = "toil_tracker.cli:cli"
 
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "ruff>=0.4.0",
+]
+
 [tool.setuptools.packages.find]
 include = ["toil_tracker*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py39"
+line-length = 120

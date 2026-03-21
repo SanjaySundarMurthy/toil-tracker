@@ -1,7 +1,7 @@
 """Tests for data models."""
 from toil_tracker.models import (
-    ToilTask, ToilReport, Finding, Severity, ToilCategory,
-    TaskFrequency, AutomationPotential, TOIL_RULES,
+    ToilTask, ToilReport, Finding, Severity,
+    TaskFrequency, TOIL_RULES,
     FREQUENCY_ANNUAL_MULTIPLIER,
 )
 

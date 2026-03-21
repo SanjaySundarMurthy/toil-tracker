@@ -1,6 +1,6 @@
 """Toil analyzer — applies TOIL-001 to TOIL-010 rules."""
 from ..models import (
-    ToilTask, ToilReport, Finding, Severity, ToilCategory,
+    ToilTask, ToilReport, Finding, ToilCategory,
     TaskFrequency, AutomationPotential, TOIL_RULES,
 )
 

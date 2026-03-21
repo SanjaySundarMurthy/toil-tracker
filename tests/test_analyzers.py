@@ -2,7 +2,7 @@
 from toil_tracker.parser import parse_inventory
 from toil_tracker.analyzers.toil_analyzer import analyze_toil
 from toil_tracker.models import (
-    ToilTask, ToilCategory, TaskFrequency, AutomationPotential, Severity,
+    ToilTask, ToilCategory, TaskFrequency,
 )
 
 
